@@ -1,4 +1,4 @@
-# Charles Schwab (charles-schwab)
+# Charles Schwab
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,99 +66,169 @@
 
 Charles Schwab is a financial services company providing brokerage, banking, asset management, and financial advisory services to individual investors and independent investment advisors. The Schwab Developer Portal exposes Trader APIs that let registered applications access account balances, positions, and orders, place equity and option trades, and consume real-time and historical market data through OAuth 2.0-secured REST endpoints.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/charles-schwab/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/charles-schwab/refs/heads/main/apis.yml)
+**Areas:** Account · Banking · Brokerage · Financial Services · Investing · Market Data · Authentication · Order · Trading · Fortune 500 · Wealth Management
 
-## Scope
+## Charles Schwab on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Charles Schwab is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/charles-schwab/](https://apis.io/providers/charles-schwab/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (10)
 
-- Accounts
-- Banking
-- Brokerage
-- Financial Services
-- Investing
-- Market Data
-- OAuth 2.0
-- Orders
-- Trading
+- [Charles Schwab Accounts API](https://apis.io/apis/charles-schwab/charles-schwab-accounts-api/) — Linked brokerage accounts, balances, and positions
+- [Charles Schwab Instruments API](https://apis.io/apis/charles-schwab/charles-schwab-instruments-api/) — Instrument metadata search
+- [Charles Schwab Market Hours API](https://apis.io/apis/charles-schwab/charles-schwab-market-hours-api/) — Market hours by product
+- [Charles Schwab Movers API](https://apis.io/apis/charles-schwab/charles-schwab-movers-api/) — Top movers within indexes
+- [Charles Schwab Options API](https://apis.io/apis/charles-schwab/charles-schwab-options-api/) — Option chain and expiration data
+- [Charles Schwab Orders API](https://apis.io/apis/charles-schwab/charles-schwab-orders-api/) — Place, retrieve, and cancel orders
+- [Charles Schwab Price History API](https://apis.io/apis/charles-schwab/charles-schwab-price-history-api/) — Historical price candles
+- [Charles Schwab Quotes API](https://apis.io/apis/charles-schwab/charles-schwab-quotes-api/) — Real-time and delayed quote data
+- [Charles Schwab Transactions API](https://apis.io/apis/charles-schwab/charles-schwab-transactions-api/) — Account transaction history
+- [Charles Schwab User Preferences API](https://apis.io/apis/charles-schwab/charles-schwab-user-preferences-api/) — User account preferences and metadata
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-03-21
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### GraphQL (1)
 
-### Charles Schwab Trader API
+GraphQL schemas.
 
-The Schwab Trader API provides authenticated access to retail brokerage accounts. Applications can list linked accounts, retrieve balances and positions, fetch and cancel orders, place new orders for equities and options, retrieve transactions, and stream account activity.
+- [Moved to /providers/charles-schwab/](https://apis.io/graphqls/charles-schwab/charles-schwab-graphql/)
 
-- **Human URL:** [https://developer.schwab.com/products/trader-api--individual](https://developer.schwab.com/products/trader-api--individual)
-- **Base URL:** `https://api.schwabapi.com/trader/v1`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Accounts
-- Brokerage
-- Orders
-- Trading
-- Transactions
+- [Charles Schwab Agentic Access](https://apis.io/agentic-access/charles-schwab/charles-schwab-agentic-access/)
 
-#### Properties
+#### JSON Schema (3)
 
-- [Documentation](https://developer.schwab.com/products/trader-api--individual)
-- [Getting Started](https://developer.schwab.com/user-guides/get-started)
-- [Authentication](https://developer.schwab.com/user-guides/get-started/authenticate-with-oauth)
-- [OpenAPI](openapi/charles-schwab-trader-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/charles-schwab-trader-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/charles-schwab-trader-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Spectral Rules](spectral/charles-schwab-spectral.yml) — [Spectral](https://docs.stoplight.io/docs/spectral)
+The data models the API reads and writes.
 
-### Charles Schwab Market Data API
+- [Schwab Account](https://apis.io/schemas/charles-schwab/charles-schwab-account/)
+- [Schwab Order](https://apis.io/schemas/charles-schwab/charles-schwab-order/)
+- [Schwab Quote](https://apis.io/schemas/charles-schwab/charles-schwab-quote/)
 
-The Schwab Market Data API exposes real-time and historical quotes, option chains, price history, market hours, instrument metadata, and daily movers for the major US indices, supporting market analytics and trading decision tools.
+#### JSON-LD (1)
 
-- **Human URL:** [https://developer.schwab.com/products/trader-api--individual](https://developer.schwab.com/products/trader-api--individual)
-- **Base URL:** `https://api.schwabapi.com/marketdata/v1`
+Linked-data contexts for the provider's vocabulary.
 
-#### Tags
+- [Charles Schwab Context](https://apis.io/jsonld/charles-schwab/charles-schwab-context/)
 
-- Equities
-- Market Data
-- Options
-- Quotes
+#### Collections (12)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://developer.schwab.com/products/trader-api--individual)
-- [Authentication](https://developer.schwab.com/user-guides/get-started/authenticate-with-oauth)
-- [OpenAPI](openapi/charles-schwab-market-data-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/charles-schwab-market-data-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/charles-schwab-market-data-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Charles Schwab Market Data Accounts API](https://apis.io/collections/charles-schwab/open-charles-schwab-accounts-api/)
+- [Charles Schwab Market Data Accounts Instruments API](https://apis.io/collections/charles-schwab/open-charles-schwab-instruments-api/)
+- [Charles Schwab Market Data API](https://apis.io/collections/charles-schwab/open-charles-schwab-market-data-api/)
+- [Charles Schwab Market Data Accounts Market Hours API](https://apis.io/collections/charles-schwab/open-charles-schwab-market-hours-api/)
+- [Charles Schwab Market Data Accounts Movers API](https://apis.io/collections/charles-schwab/open-charles-schwab-movers-api/)
+- [Charles Schwab Market Data Accounts Options API](https://apis.io/collections/charles-schwab/open-charles-schwab-options-api/)
+- [Charles Schwab Market Data Accounts Orders API](https://apis.io/collections/charles-schwab/open-charles-schwab-orders-api/)
+- [Charles Schwab Market Data Accounts Price History API](https://apis.io/collections/charles-schwab/open-charles-schwab-price-history-api/)
+- [Charles Schwab Market Data Accounts Quotes API](https://apis.io/collections/charles-schwab/open-charles-schwab-quotes-api/)
+- [Charles Schwab Trader API](https://apis.io/collections/charles-schwab/open-charles-schwab-trader-api/)
+- [Charles Schwab Market Data Accounts Transactions API](https://apis.io/collections/charles-schwab/open-charles-schwab-transactions-api/)
+- [Charles Schwab Market Data Accounts User Preferences API](https://apis.io/collections/charles-schwab/open-charles-schwab-user-preferences-api/)
 
-## Common Properties
+#### Governance rules (1)
 
-- [LinkedIn](https://www.linkedin.com/company/charles-schwab)
+Spectral rulesets for the provider's contracts.
+
+- [Charles Schwab — jsonschema rules](https://apis.io/rules/charles-schwab/charles-schwab-jsonschema-spectral-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Charles Schwab Authentication](https://apis.io/security/charles-schwab/charles-schwab-authentication/)
+- [Charles Schwab Domain Security](https://apis.io/security/charles-schwab/charles-schwab-domain-security/)
+- [Charles Schwab Vulnerability Disclosure](https://apis.io/security/charles-schwab/charles-schwab-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Charles Schwab Scopes](https://apis.io/scopes/charles-schwab/charles-schwab-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Charles Schwab Plans Pricing](https://apis.io/plans/charles-schwab/charles-schwab-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Charles Schwab Rate Limits](https://apis.io/rate-limits/charles-schwab/charles-schwab-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Charles Schwab Finops](https://apis.io/finops/charles-schwab/charles-schwab-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.schwab.com)
-- [Developer Portal](https://developer.schwab.com/)
 - [Documentation](https://developer.schwab.com/user-guides)
-- [Authentication](https://developer.schwab.com/user-guides/get-started/authenticate-with-oauth)
-- [Sign Up](https://developer.schwab.com/register)
-- [Dashboard](https://developer.schwab.com/dashboard)
 - [Support](https://developer.schwab.com/contact-us)
-- [Terms of Service](https://developer.schwab.com/terms)
-- [Privacy Policy](https://www.schwab.com/legal/online-privacy)
-- [JSON-LD](json-ld/charles-schwab-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [JSON Schema](json-schema/charles-schwab-account-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/charles-schwab-order-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/charles-schwab-quote-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [L L Ms Txt](https://developer.schwab.com/llms.txt)
+- [Terms of service](https://developer.schwab.com/terms)
+- [Privacy policy](https://www.schwab.com/legal/online-privacy)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 38.4** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 48.7 |
+| Contract governance | 9.8 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 28.9 |
+
+**Agent readiness 24.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 34.6** — Banking & Open Finance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/charles-schwab/](https://apis.io/providers/charles-schwab/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Charles Schwab: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/charles-schwab/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
