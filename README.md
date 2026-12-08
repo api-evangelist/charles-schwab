@@ -66,7 +66,7 @@
 
 Charles Schwab is a financial services company providing brokerage, banking, asset management, and financial advisory services to individual investors and independent investment advisors. The Schwab Developer Portal exposes Trader APIs that let registered applications access account balances, positions, and orders, place equity and option trades, and consume real-time and historical market data through OAuth 2.0-secured REST endpoints.
 
-**Areas:** Account · Banking · Brokerage · Financial Services · Investing · Market Data · Authentication · Order · Trading · Fortune 500 · Wealth Management
+**Areas:** Account · Banking · Brokerage · Financial Services · Investing · Market Data · OAuth · Order · Trading · Fortune 500 · Wealth Management · Authentication
 
 ## Charles Schwab on APIs.io
 
@@ -88,12 +88,6 @@ Everything profiled for Charles Schwab is published on APIs.io rather than in th
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/charles-schwab/](https://apis.io/graphqls/charles-schwab/charles-schwab-graphql/)
 
 #### Agentic access (1)
 
@@ -132,11 +126,12 @@ Postman and Open Collection request collections.
 - [Charles Schwab Market Data Accounts Transactions API](https://apis.io/collections/charles-schwab/open-charles-schwab-transactions-api/)
 - [Charles Schwab Market Data Accounts User Preferences API](https://apis.io/collections/charles-schwab/open-charles-schwab-user-preferences-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Charles Schwab — jsonschema rules](https://apis.io/rules/charles-schwab/charles-schwab-jsonschema-spectral-rules/)
+- [Charles Schwab API Rules](https://apis.io/rules/charles-schwab/charles-schwab-rules/)
 
 #### Security (3)
 
@@ -182,18 +177,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 48.7 |
+| Contract quality | 55.0 |
 | Contract governance | 9.8 |
-| Operational transparency | 7.9 |
-| Developer ergonomics | 47.6 |
-| Access clarity | 28.9 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 23.4 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 24.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -216,6 +211,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 34.6** — Banking & Open Finance
 
